@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty CRUD</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+    <div class="page-overlay"></div>
+
+    <main class="app-shell">
+
+        <section class="hero">
+            <p class="eyebrow">Proyecto práctico con Spring Boot + HTML + CSS + JS</p>
+            <h1>Rick and Morty CRUD</h1>
+            <p class="hero-description">
+                Interfaz temática para practicar un CRUD sencillo inspirado en el multiverso de
+                Rick and Morty. Desde esta landing podrás registrar, visualizar y actualizar
+                personajes dentro de una experiencia visual más atractiva, inmersiva y centrada
+                en la usabilidad.
+            </p>
+        </section>
+
+        <section class="content-grid">
+
+            <article class="panel glass-panel">
+                <div class="panel-header">
+                    <h2>Crear personaje</h2>
+                </div>
+
+                <form id="characterForm" class="character-form">
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" placeholder="Ej. Rick Sanchez">
+                        </div>
+
+                        <div class="field">
+                            <label for="specie">Especie</label>
+                            <input type="text" id="specie" placeholder="Ej. Human">
+                        </div>
+
+                        <div class="field">
+                            <label for="gender">Género</label>
+                            <input type="text" id="gender" placeholder="Ej. Male">
+                        </div>
+
+                        <div class="field">
+                            <label for="origin">Origen</label>
+                            <input type="text" id="origin" placeholder="Ej. Earth C-137">
+                        </div>
+
+                        <div class="field">
+                            <label for="type">Tipo</label>
+                            <input type="text" id="type" placeholder="Ej. Scientist">
+                        </div>
+
+                        <div class="field field-full">
+                            <label for="image">Imagen</label>
+                            <input type="file" id="image" placeholder="Pega aquí la URL de la imagen del personaje">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Crear personaje</button>
+                </form>
+            </article>
+
+            <aside class="panel info-panel">
+                <div class="panel-header">
+                    <h2>Laboratorio CRUD</h2>
+                </div>
+
+                <p>
+                    Esta página se diseñó para que la práctica técnica no se vea como un formulario
+                    aislado, sino como una pequeña aplicación con identidad visual. La intención es
+                    conectar el backend en Spring, consumir endpoints y visualizar
+                    personajes con una presentación más profesional y clara.
+                </p>
+
+                <div class="info-box">
+                    <h3>Operaciones esperadas</h3>
+                    <p>
+                        Crear registros, mostrarlos en pantalla, editar información existente y
+                        reforzar el flujo completo de interacción entre frontend, controlador,
+                        servicio y base de datos.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Enfoque visual</h3>
+                    <p>
+                        Se utiliza un contenedor central con resplandor verde tipo portal,
+                        transparencias, desenfoque de fondo y tipografía temática para conservar la
+                        esencia de Rick and Morty sin sacrificar legibilidad.
+                    </p>
+                </div>
+            </aside>
+
+        </section>
+
+        <section class="panel glass-panel">
+            <div class="panel-header">
+                <h2>Personajes registrados</h2>
+            </div>
+
+            <div id="charactersContainer" class="character-grid">
+                <div class="empty-state">
+                    <h3>No hay personajes cargados todavía</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel glass-panel update-section">
+            <div class="panel-header">
+                <h2>Actualizar personaje</h2>
+            </div>
+
+            <form id="updateForm" class="character-form">
+                <input type="hidden" id="updateId">
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="updateName">Nombre</label>
+                        <input type="text" id="updateName" placeholder="Nuevo nombre">
+                    </div>
+
+                    <div class="field">
+                        <label for="updateSpecie">Especie</label>
+                        <input type="text" id="updateSpecie" placeholder="Nueva especie">
+                    </div>
+
+                    <div class="field">
+                        <label for="updateGender">Género</label>
+                        <input type="text" id="updateGender" placeholder="Nuevo género">
+                    </div>
+
+                    <div class="field">
+                        <label for="updateOrigin">Origen</label>
+                        <input type="text" id="updateOrigin" placeholder="Nuevo origen">
+                    </div>
+
+                    <div class="field">
+                        <label for="updateType">Tipo</label>
+                        <input type="text" id="updateType" placeholder="Nuevo tipo">
+                    </div>
+
+                    <div class="field field-full">
+                        <label for="updateImage">Imagen</label>
+                        <input type="text" id="updateImage" placeholder="Nueva URL de imagen">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-secondary">Actualizar personaje</button>
+            </form>
+        </section>
+
+        <footer class="footer">
+            <p>
+                Diseño conceptual para práctica académica de un CRUD sencillo con temática de
+                Rick and Morty. © 2026 Egar Saltillo
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="./scripts/renderCharacters.js"></script>
+    <script src="./scripts/makeCharacter.js"></script>
+</body>
+</html>
