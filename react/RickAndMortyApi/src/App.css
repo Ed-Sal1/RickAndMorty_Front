@@ -1,0 +1,62 @@
+@font-face {
+    font-family: "Wubba";
+    src: url("../assets/WubbaLubbaDubDub.otf") format("opentype"),
+         url("../assets/WubbaLubbaDubDub.ttf") format("truetype");
+    font-display: swap;
+}
+
+:root{
+    --bg-dark: #04110d;
+    --bg-deep: #071a14;
+    --panel-green: rgba(44, 122, 77, 0.30);
+    --panel-border: rgba(127, 255, 173, 0.38);
+    --portal-green: #7dff72;
+    --portal-green-soft: #b8ff6a;
+    --accent-cyan: #7ef9ff;
+    --text-main: #f3fff7;
+    --text-soft: rgba(243, 255, 247, 0.82);
+    --shadow-green: 0 0 18px rgba(125, 255, 114, 0.35),
+                    0 0 45px rgba(40, 255, 170, 0.18);
+    --radius-xl: 28px;
+    --radius-lg: 18px;
+    --radius-md: 12px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    min-height: 100%;
+}
+
+body{
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+    color: var(--text-main);
+    background:
+        linear-gradient(rgba(0, 15, 10, 0.55), rgba(0, 15, 10, 0.78)),
+        url("src/assets/rickandmorty2.gif") center center / cover no-repeat fixed;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.app-shell{
+    position: relative;
+    z-index: 1;
+    width: min(1180px, 92%);
+    margin: 40px auto;
+    padding: 34px;
+    border-radius: 34px;
+    background: linear-gradient(
+        180deg,
+        rgba(10, 44, 29, 0.78) 0%,
+        rgba(8, 30, 21, 0.84) 100%
+    );
+    border: 1px solid rgba(136, 255, 161, 0.32);
+    box-shadow:
+        0 0 0 1px rgba(200, 255, 215, 0.04) inset,
+        0 0 30px rgba(110, 255, 130, 0.18),
+        0 0 75px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(10px);
+}
